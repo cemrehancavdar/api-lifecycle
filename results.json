@@ -1,0 +1,110 @@
+[
+  {
+    "scenario": "Health check",
+    "sample_count": 200,
+    "median_ms": {
+      "client_total_ms": 69.63,
+      "network_ms": 69.244,
+      "total_server_ms": 0.303,
+      "framework_ms": 0.248,
+      "db_total_ms": 0.0,
+      "db_driver_ms": 0.0,
+      "db_orm_overhead_ms": 0.0,
+      "serialize_ms": 0.017,
+      "encode_ms": 0.036
+    },
+    "percentage_of_total": {
+      "network_ms_pct": 99.4,
+      "total_server_ms_pct": 0.4,
+      "framework_ms_pct": 0.4,
+      "db_total_ms_pct": 0.0,
+      "db_driver_ms_pct": 0.0,
+      "db_orm_overhead_ms_pct": 0.0,
+      "serialize_ms_pct": 0.0,
+      "encode_ms_pct": 0.1
+    },
+    "median_query_count": 0,
+    "response_size_bytes": 15
+  },
+  {
+    "scenario": "Single book + author",
+    "sample_count": 200,
+    "median_ms": {
+      "client_total_ms": 68.807,
+      "network_ms": 56.852,
+      "total_server_ms": 11.523,
+      "framework_ms": 0.5,
+      "db_total_ms": 10.766,
+      "db_driver_ms": 6.001,
+      "db_orm_overhead_ms": 4.575,
+      "serialize_ms": 0.145,
+      "encode_ms": 0.065
+    },
+    "percentage_of_total": {
+      "network_ms_pct": 82.6,
+      "total_server_ms_pct": 16.7,
+      "framework_ms_pct": 0.7,
+      "db_total_ms_pct": 15.6,
+      "db_driver_ms_pct": 8.7,
+      "db_orm_overhead_ms_pct": 6.6,
+      "serialize_ms_pct": 0.2,
+      "encode_ms_pct": 0.1
+    },
+    "median_query_count": 4.0,
+    "response_size_bytes": 893
+  },
+  {
+    "scenario": "100 books, full details",
+    "sample_count": 200,
+    "median_ms": {
+      "client_total_ms": 97.014,
+      "network_ms": 66.585,
+      "total_server_ms": 30.231,
+      "framework_ms": 0.742,
+      "db_total_ms": 25.422,
+      "db_driver_ms": 10.599,
+      "db_orm_overhead_ms": 14.174,
+      "serialize_ms": 3.053,
+      "encode_ms": 0.72
+    },
+    "percentage_of_total": {
+      "network_ms_pct": 68.6,
+      "total_server_ms_pct": 31.2,
+      "framework_ms_pct": 0.8,
+      "db_total_ms_pct": 26.2,
+      "db_driver_ms_pct": 10.9,
+      "db_orm_overhead_ms_pct": 14.6,
+      "serialize_ms_pct": 3.1,
+      "encode_ms_pct": 0.7
+    },
+    "median_query_count": 5.0,
+    "response_size_bytes": 35265
+  },
+  {
+    "scenario": "100 books, N+1 queries",
+    "sample_count": 200,
+    "median_ms": {
+      "client_total_ms": 613.191,
+      "network_ms": 82.217,
+      "total_server_ms": 491.918,
+      "framework_ms": 1.296,
+      "db_total_ms": 485.37,
+      "db_driver_ms": 330.353,
+      "db_orm_overhead_ms": 152.146,
+      "serialize_ms": 2.587,
+      "encode_ms": 0.69
+    },
+    "percentage_of_total": {
+      "network_ms_pct": 13.4,
+      "total_server_ms_pct": 80.2,
+      "framework_ms_pct": 0.2,
+      "db_total_ms_pct": 79.2,
+      "db_driver_ms_pct": 53.9,
+      "db_orm_overhead_ms_pct": 24.8,
+      "serialize_ms_pct": 0.4,
+      "encode_ms_pct": 0.1
+    },
+    "median_query_count": 302.0,
+    "response_size_bytes": 35265
+  }
+]
